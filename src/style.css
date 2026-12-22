@@ -75,3 +75,6 @@
 @media(min-width:601px){.editor .editor-toolbar{flex-direction:row;align-items:center}.editor .editor-toolbar>.editor-book-heading{flex:1}.editor .editor-actions{width:270px;flex-shrink:0}}
 @media(max-width:350px){.editor-book-heading .editor-title{font-size:20px}.scene-settings{padding:6px;grid-template-columns:36px minmax(0,1fr) 36px 36px;gap:4px}.scene-settings .page-order-open,.scene-settings .scene-add-button,.scene-settings .scene-delete-button{width:36px;min-width:36px}.book-composer .leaf-heading>span{font-size:11px}.artwork-menu summary{width:30px}.book-composer .leaf-completion{width:30px;min-width:30px}.book-composer .pair-upload-row{flex-direction:column;align-items:stretch}.book-composer .pair-upload{justify-content:center}.insert-spread-button{width:34px;min-width:34px}}
 .book-composer .book-leaf:first-of-type .artwork-menu-panel{left:0;right:auto}
+.brand-icon{overflow:hidden}
+.cloud-banner .photo-update{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#203f38;color:#fff4d9;border-radius:20px;text-decoration:none;font-weight:700}
+.cloud-banner .photo-update:disabled{opacity:.65}
